@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color:  #3665ff; 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.box {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+h2 {
+    color:  #3665ff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e0e7ff;
+    padding-bottom: 5px;
+}
+
+.speaker-img {
+    max-width: 200px;
+    border-radius: 5%;
+    display: block;
+    margin: 10px 0 20px 0;
+    border: 3px solid  #3665ff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background-color: #3665ff;
+    color: #fff;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 1em;
+}
+
+form input:focus, form select:focus {
+    outline: none;
+    border-color:  #3665ff;
+    box-shadow: 0 0 5px rgba(65, 109, 255, 0.3);
+}
+
+form button {
+    background-color: #3665ff;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #3b82f6;
+}
+
+form input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+#output {
+    margin-top: 15px;
+    font-weight: bold;
+    color: green;
+}
+
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2em;
+    }
+
+    .box {
+        padding: 20px;
+    }
+
+    .speaker-img {
+        max-width: 150px;
+    }
+}
